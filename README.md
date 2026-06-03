@@ -250,4 +250,4 @@ Now building AI-powered systems with Python, FastAPI, and LLMs.
 
 ## 📄 License
 
-MIT License — use it, fork it, build on it.
+MIT License — use it, fork it, and build on it.
